@@ -1,0 +1,4 @@
+Junior Python developer, finishing a computer science degree.
+Skills: Python, SQL, REST APIs, Git, some JavaScript.
+Looking for: remote junior roles or internships in backend or data.
+Not a fit: senior roles, sales, customer support.

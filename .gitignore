@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+seen.json
+briefing.log
+**/briefings/*.txt

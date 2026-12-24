@@ -1,0 +1,2 @@
+# Add with: crontab -e   (replace the path with where you saved the folder)
+0 7 * * * /usr/bin/python3 /path/to/002-ai-morning-briefing/briefing.py
