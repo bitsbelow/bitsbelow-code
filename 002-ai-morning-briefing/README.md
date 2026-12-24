@@ -1,6 +1,6 @@
-# Your laptop finds new Python jobs while you sleep
+# Your laptop finds new job offers while you sleep
 
-Code from the BitsBelow video **"Your Laptop Finds New Python Jobs While You Sleep (Free Local AI)"**: https://youtu.be/Qc6dP3Wl39Y
+Code from the BitsBelow video **"Your Laptop Finds New Job Offers While You Sleep (Free Local AI)"**: https://youtu.be/Qc6dP3Wl39Y
 
 Every run, `briefing.py`:
 1. asks the free [Himalayas jobs API](https://himalayas.app/docs/openapi.json) for the newest remote Python jobs (no API key needed as of December 2026),
